@@ -6,80 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:hmkX3NYHwFv7GHL3fhNO9
-SUMMARY:CRM(赛富时) 发布财报
-DTSTAMP:20261209T180354Z
-DTSTART:20261202T120000Z
-DESCRIPTION:财务季度：Oct/2026 \n公司：赛富时 \n预计每股收益: $2.41，当前市值: 0.15T。\n\n在富途查看：ht
-	tps://www.futunn.com/hk/stock/CRM-US \n在老虎查看：https://www.laohu8.com/stock/
-	CRM \nTradingView：https://www.tradingview.com/symbols/CRM/
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT1H
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rKih__Gqlo5iqlAVJDBfE
-SUMMARY:SNOW(Snowflake) 发布财报
-DTSTAMP:20261209T180354Z
-DTSTART:20261202T120000Z
-DESCRIPTION:财务季度：Oct/2026 \n公司：Snowflake \n预计每股收益: ($0.32)，当前市值: 0.11T。\n\n
-	在富途查看：https://www.futunn.com/hk/stock/SNOW-US \n在老虎查看：https://www.laohu8.c
-	om/stock/SNOW \nTradingView：https://www.tradingview.com/symbols/SNOW/
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT1H
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:xtEUASeM0VFQMzfDovany
-SUMMARY:AI(C3.ai\, Inc.) 发布财报
-DTSTAMP:20261209T180354Z
-DTSTART:20261202T120000Z
-DESCRIPTION:财务季度：Oct/2026 \n公司：C3.ai\, Inc. \n预计每股收益: ($0.58)，当前市值: 0.94B。\
-	n\n在富途查看：https://www.futunn.com/hk/stock/AI-US \n在老虎查看：https://www.laohu8.
-	com/stock/AI \nTradingView：https://www.tradingview.com/symbols/AI/
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT1H
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:rjudfN5jG5UVv37uuVzcG
-SUMMARY:LULU(lululemon athletica) 发布财报
-DTSTAMP:20261209T180354Z
-DTSTART:20261208T120000Z
-DESCRIPTION:财务季度：Oct/2026 \n公司：lululemon athletica \n预计每股收益: $0.99，当前市值: 10
-	.10B。\n\n在富途查看：https://www.futunn.com/hk/stock/LULU-US \n在老虎查看：https://www
-	.laohu8.com/stock/LULU \nTradingView：https://www.tradingview.com/symbols/L
-	ULU/
-STATUS:CONFIRMED
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-DURATION:PT1H
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Reminder
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:zPQIIP1P4dHBZBN60XMXf
-SUMMARY:AVGO(博通) 盘后发布财报
-DTSTAMP:20261209T180354Z
-DTSTART:20261209T200000Z
-DESCRIPTION:财务季度：Oct/2026 \n公司：博通 \n预计每股收益: $3.45，当前市值: 1.49T。\n\n在富途查看：htt
+UID:pX2-oAkEUQiP-3tBMKoks
+SUMMARY:AVGO(博通) 发布财报
+DTSTAMP:20261216T003327Z
+DTSTART:20261209T120000Z
+DESCRIPTION:财务季度：Oct/2026 \n公司：博通 \n预计每股收益: $3.45，当前市值: 1.66T。\n\n在富途查看：htt
 	ps://www.futunn.com/hk/stock/AVGO-US \n在老虎查看：https://www.laohu8.com/stock/
 	AVGO \nTradingView：https://www.tradingview.com/symbols/AVGO/
 STATUS:CONFIRMED
@@ -88,15 +19,15 @@ DURATION:PT1H
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
-TRIGGER:-PT8H
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gFFFnUmOt652rxSX1sLCu
-SUMMARY:ADBE(Adobe) 盘后发布财报
-DTSTAMP:20261209T180354Z
-DTSTART:20261209T200000Z
-DESCRIPTION:财务季度：Nov/2026 \n公司：Adobe \n预计每股收益: $5.11，当前市值: 85.80B。\n\n在富途查看
+UID:ePfzk2938PUvdra3qZpf8
+SUMMARY:ADBE(Adobe) 发布财报
+DTSTAMP:20261216T003327Z
+DTSTART:20261209T120000Z
+DESCRIPTION:财务季度：Nov/2026 \n公司：Adobe \n预计每股收益: $5.11，当前市值: 79.80B。\n\n在富途查看
 	：https://www.futunn.com/hk/stock/ADBE-US \n在老虎查看：https://www.laohu8.com/st
 	ock/ADBE \nTradingView：https://www.tradingview.com/symbols/ADBE/
 STATUS:CONFIRMED
@@ -105,15 +36,15 @@ DURATION:PT1H
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
-TRIGGER:-PT8H
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:y9DjPKfmmVA7mKUPkTte-
-SUMMARY:COST(好市多) 盘后发布财报
-DTSTAMP:20261209T180354Z
-DTSTART:20261210T200000Z
-DESCRIPTION:财务季度：Nov/2026 \n公司：好市多 \n预计每股收益: $4.90，当前市值: 0.48T。\n\n在富途查看：ht
+UID:9lKiyqZyilMN33oztofx8
+SUMMARY:COST(好市多) 发布财报
+DTSTAMP:20261216T003327Z
+DTSTART:20261210T120000Z
+DESCRIPTION:财务季度：Nov/2026 \n公司：好市多 \n预计每股收益: $4.92，当前市值: 0.46T。\n\n在富途查看：ht
 	tps://www.futunn.com/hk/stock/COST-US \n在老虎查看：https://www.laohu8.com/stock
 	/COST \nTradingView：https://www.tradingview.com/symbols/COST/
 STATUS:CONFIRMED
@@ -122,16 +53,16 @@ DURATION:PT1H
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
-TRIGGER:-PT8H
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:yu8CN_R-GEgL9iP_qn0OT
-SUMMARY:PL(Planet  Labs Pbc) 盘后发布财报
-DTSTAMP:20261209T180354Z
-DTSTART:20261210T200000Z
-DESCRIPTION:财务季度：Oct/2026 \n公司：Planet  Labs Pbc \n预计每股收益: ($0.08)，当前市值: 3.9
-	3B。\n\n在富途查看：https://www.futunn.com/hk/stock/PL-US \n在老虎查看：https://www.lao
+UID:pnqlvNcMZ_6Z3IhLvoIuf
+SUMMARY:PL(Planet  Labs Pbc) 发布财报
+DTSTAMP:20261216T003327Z
+DTSTART:20261210T120000Z
+DESCRIPTION:财务季度：Oct/2026 \n公司：Planet  Labs Pbc \n预计每股收益: ($0.08)，当前市值: 4.3
+	2B。\n\n在富途查看：https://www.futunn.com/hk/stock/PL-US \n在老虎查看：https://www.lao
 	hu8.com/stock/PL \nTradingView：https://www.tradingview.com/symbols/PL/
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -139,15 +70,15 @@ DURATION:PT1H
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
-TRIGGER:-PT8H
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:qaSGisAfJy3gEdGe2ozgJ
-SUMMARY:ORCL(甲骨文) 盘后发布财报
-DTSTAMP:20261209T180354Z
-DTSTART:20261214T200000Z
-DESCRIPTION:财务季度：Nov/2026 \n公司：甲骨文 \n预计每股收益: $1.56，当前市值: 0.29T。\n\n在富途查看：ht
+UID:CxmbUeRQpvkTHLfBvMuIO
+SUMMARY:ORCL(甲骨文) 发布财报
+DTSTAMP:20261216T003327Z
+DTSTART:20261214T120000Z
+DESCRIPTION:财务季度：Nov/2026 \n公司：甲骨文 \n预计每股收益: $1.56，当前市值: 0.30T。\n\n在富途查看：ht
 	tps://www.futunn.com/hk/stock/ORCL-US \n在老虎查看：https://www.laohu8.com/stock
 	/ORCL \nTradingView：https://www.tradingview.com/symbols/ORCL/
 STATUS:CONFIRMED
@@ -156,15 +87,15 @@ DURATION:PT1H
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Reminder
-TRIGGER:-PT8H
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:gWv2ZBTp1W-67_s-y9028
+UID:hf-_Gr27U5MTNyaoULuxS
 SUMMARY:MU(美光科技) 盘后发布财报
-DTSTAMP:20261209T180354Z
+DTSTAMP:20261216T003327Z
 DTSTART:20261217T200000Z
-DESCRIPTION:财务季度：Nov/2026 \n公司：美光科技 \n预计每股收益: $37.95，当前市值: 0.75T。\n\n在富途查看：
+DESCRIPTION:财务季度：Nov/2026 \n公司：美光科技 \n预计每股收益: $38.22，当前市值: 0.84T。\n\n在富途查看：
 	https://www.futunn.com/hk/stock/MU-US \n在老虎查看：https://www.laohu8.com/stock
 	/MU \nTradingView：https://www.tradingview.com/symbols/MU/
 STATUS:CONFIRMED
@@ -177,11 +108,11 @@ TRIGGER:-PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:xwzy7yaiLqLJU6DpiblHR
+UID:s1i_xj6YRQDGjZR2R3oRw
 SUMMARY:NKE(耐克) 盘后发布财报
-DTSTAMP:20261209T180354Z
+DTSTAMP:20261216T003327Z
 DTSTART:20261217T200000Z
-DESCRIPTION:财务季度：Nov/2026 \n公司：耐克 \n预计每股收益: $0.36，当前市值: 51.10B。\n\n在富途查看：ht
+DESCRIPTION:财务季度：Nov/2026 \n公司：耐克 \n预计每股收益: $0.36，当前市值: 51.30B。\n\n在富途查看：ht
 	tps://www.futunn.com/hk/stock/NKE-US \n在老虎查看：https://www.laohu8.com/stock/
 	NKE \nTradingView：https://www.tradingview.com/symbols/NKE/
 STATUS:CONFIRMED
@@ -194,11 +125,11 @@ TRIGGER:-PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:glGo3iSV5fPH6yxTOtYQp
+UID:75Yn5LT30s5PB5RxLOD6C
 SUMMARY:ACN(埃森哲) 盘前发布财报
-DTSTAMP:20261209T180354Z
+DTSTAMP:20261216T003327Z
 DTSTART:20261217T120000Z
-DESCRIPTION:财务季度：Nov/2026 \n公司：埃森哲 \n预计每股收益: $3.90，当前市值: 0.17T。\n\n在富途查看：ht
+DESCRIPTION:财务季度：Nov/2026 \n公司：埃森哲 \n预计每股收益: $3.90，当前市值: 0.16T。\n\n在富途查看：ht
 	tps://www.futunn.com/hk/stock/ACN-US \n在老虎查看：https://www.laohu8.com/stock/
 	ACN \nTradingView：https://www.tradingview.com/symbols/ACN/
 STATUS:CONFIRMED
@@ -211,11 +142,11 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:wnPhkYrrfps5vn31Cm_2W
+UID:jhnSUYBgF0x8HUNYWZaSu
 SUMMARY:ARQQ(Arqit Quantum Inc.) 盘前发布财报
-DTSTAMP:20261209T180354Z
+DTSTAMP:20261216T003327Z
 DTSTART:20261217T120000Z
-DESCRIPTION:财务季度：Sep/2026 \n公司：Arqit Quantum Inc. \n预计每股收益: ，当前市值: 0.32B。\n
+DESCRIPTION:财务季度：Sep/2026 \n公司：Arqit Quantum Inc. \n预计每股收益: ，当前市值: 0.27B。\n
 	\n在富途查看：https://www.futunn.com/hk/stock/ARQQ-US \n在老虎查看：https://www.laohu8
 	.com/stock/ARQQ \nTradingView：https://www.tradingview.com/symbols/ARQQ/
 STATUS:CONFIRMED
@@ -228,13 +159,30 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:CxS6PWylzqWy6BO2za4Wq
-SUMMARY:CCL(嘉年华邮轮) 发布财报
-DTSTAMP:20261209T180354Z
+UID:Whjf8qNKyE5q8bjBe0fFm
+SUMMARY:CCL(嘉年华邮轮) 盘前发布财报
+DTSTAMP:20261216T003327Z
 DTSTART:20261218T120000Z
-DESCRIPTION:财务季度：Nov/2026 \n公司：嘉年华邮轮 \n预计每股收益: $0.23，当前市值: 39B。\n\n在富途查看：ht
-	tps://www.futunn.com/hk/stock/CCL-US \n在老虎查看：https://www.laohu8.com/stock/
-	CCL \nTradingView：https://www.tradingview.com/symbols/CCL/
+DESCRIPTION:财务季度：Nov/2026 \n公司：嘉年华邮轮 \n预计每股收益: $0.23，当前市值: 38.20B。\n\n在富途查看
+	：https://www.futunn.com/hk/stock/CCL-US \n在老虎查看：https://www.laohu8.com/sto
+	ck/CCL \nTradingView：https://www.tradingview.com/symbols/CCL/
+STATUS:CONFIRMED
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+DURATION:PT1H
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:O1UCxmamkkiugbo2MbfsA
+SUMMARY:AIR(AAR公司) 发布财报
+DTSTAMP:20261216T003327Z
+DTSTART:20270105T120000Z
+DESCRIPTION:财务季度：Nov/2026 \n公司：AAR公司 \n预计每股收益: $1.39，当前市值: 4.29B。\n\n在富途查看：
+	https://www.futunn.com/hk/stock/AIR-US \n在老虎查看：https://www.laohu8.com/stoc
+	k/AIR \nTradingView：https://www.tradingview.com/symbols/AIR/
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 DURATION:PT1H
